@@ -1,6 +1,7 @@
-﻿# VentGauge OTA - Ibiza 6J (TEST kanali)
+# VentGauge OTA - SEAT Ibiza 6J
 
-Gelistirme/test firmware yayin kanali. Sadece derlenmis .bin dosyalari - kaynak kod ozel depoda.
+Test kanalı. Bu depoda yalnızca **şifreli** yazılım güncellemeleri (`.vge`) yayınlanır; kaynak kod burada değildir.
 
-Musteri cihazlari bu kanali KULLANMAZ; varsayilan kararli kanal ventgauge-ibiza-6j-ota deposudur. Cihazda Ayarlar sayfasindan KANAL: TEST secilirse buradan guncelleme alinir.
-
+- Cihaz, bu deponun en son Release etiketini (`vX.Y.Z`) kendi yazılım sürümüyle karşılaştırır ve daha yeniyse güncellemeyi önerir.
+- `.vge` dosyaları yalnızca VentGauge cihazlarında çözülebilir.
+- `cihazlar.json` (varsa): cihaza özel kanal yönlendirmesi (cihaz ID -> depo adı).
